@@ -1,0 +1,2 @@
+This folder is for Minecraft versions before 1.21
+You can delete it if you use MC 1.21+

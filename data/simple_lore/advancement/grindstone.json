@@ -1,0 +1,28 @@
+{
+  "parent": "simple_lore:root",
+  "criteria": {
+    "use_block": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "minecraft:grindstone"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "use_block"
+    ]
+  ],
+  "rewards": {
+    "function": "simple_lore:lore/check_remove_lore"
+  }
+}

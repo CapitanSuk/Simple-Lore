@@ -1,0 +1,2 @@
+execute if score MinecraftVersion VersionInfo matches 19..21 run function simple_lore:message/message
+execute if score MinecraftVersion VersionInfo matches 22.. run function simple_lore:message/message21.5

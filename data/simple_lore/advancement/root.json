@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "lock": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "lock"
+    ]
+  ]
+}

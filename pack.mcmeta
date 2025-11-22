@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": "Allows you to change item lore in survival. Drop your item and a renamed paper on top of anvil and right-click to it to add lore! Use a grindstone to clear an item lore. Version 1U, tested on MC 1.14-1.21.10, made by CapitanSuk.\n\nUses Version Detector 1.4.0 by AndrewGaming587",
+    "pack_format": 81,
+    "min_format": [4,0],
+    "max_format": [88,0],
+    "supported_formats": [4,88]
+  }
+}
